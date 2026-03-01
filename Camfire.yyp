@@ -28,6 +28,7 @@
   },
   "name":"Camfire",
   "resources":[
+    {"id":{"name":"AnimationCurve1","path":"animcurves/AnimationCurve1/AnimationCurve1.yy",},},
     {"id":{"name":"Font1","path":"fonts/Font1/Font1.yy",},},
     {"id":{"name":"BirdObject","path":"objects/BirdObject/BirdObject.yy",},},
     {"id":{"name":"BorderObject","path":"objects/BorderObject/BorderObject.yy",},},

@@ -1,9 +1,7 @@
 {
   "$GMObject":"",
   "%Name":"endManager",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":2,"eventType":2,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "eventList":[],
   "managed":true,
   "name":"endManager",
   "overriddenProperties":[],
