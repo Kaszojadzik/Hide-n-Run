@@ -1,0 +1,1 @@
+draw_text(0,0, string_concat("FishPoints: ",global.FishFood))
